@@ -54,12 +54,6 @@ steps.forEach((step,index)=>{
     if(photo){photo.src=stepImages[index];photo.alt=['Choosing natural stone and materials','Developing an interior design concept','A finished contemporary interior'][index];}
   });
 });
-// Change the featured gallery image without adding dependencies.
-const gallery=document.querySelector('.gallery');
-if(gallery&&!reducedMotion){
- const frames=[...gallery.querySelectorAll('img')];
- setInterval(()=>{if(document.hidden)return;const first=frames[0].src;frames.forEach((frame,index)=>frame.src=index<frames.length-1?frames[index+1].src:first);},5000);
-}
 document.querySelectorAll('.testimonial-carousel').forEach(carousel=>{
   const track=carousel.querySelector('.testimonial-track');
   const slides=[...track.children];

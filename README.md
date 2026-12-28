@@ -18,11 +18,13 @@ Abra `http://localhost:3000/` no computador que está executando o servidor. Uma
 
 - `index.html`: página inicial.
 - `styles.css`: estilos e adaptações para desktop, tablet e celular.
-- `script.js`: navegação, rolagem, contadores, etapas, galeria, depoimentos, vídeo e validação local do formulário.
+- `script.js`: navegação, rolagem, contadores, etapas, depoimentos, vídeo e validação local do formulário.
+- `gallery.js`: carrossel infinito com deslocamento, expansão central, física de mola, arraste e teclado.
 - `assets/`: imagens, fontes e vídeo sem áudio, armazenados localmente.
 - Pastas `about-us`, `project`, `services`, `blog`, `testimonials`, `contact-us` e `404`: destinos locais dos links.
 - `RELATORIO.md`: escopo da comparação, diferenças e integrações pendentes.
-- `validation/check.py`: verificação com Playwright, quando disponível no ambiente.
+- `validation/check.py`: verificação geral com Playwright, quando disponível no ambiente.
+- `validation/gallery_check.py`: testes de movimento, expansão, loop, arraste, toque e movimento reduzido.
 
 ## Formulário
 

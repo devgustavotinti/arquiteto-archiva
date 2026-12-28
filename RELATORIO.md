@@ -33,6 +33,14 @@ A validação automatizada passou em **21 rotas locais**, contando a página ini
 
 As capturas finais foram renovadas após os ajustes visuais. O navegador visível também confirmou a primeira dobra local. Os resultados estão em `validation/results.json` e `validation/final-layout.json`.
 
+## Correção da animação da galeria
+
+A versão inicial foi enviada primeiro à branch `main`, preservando o commit de criação do repositório. Em uma alteração posterior, a troca instantânea de imagens foi substituída por cards que se deslocam lateralmente e expandem ao atravessar o centro. A implementação usa interpolação com mola, inclinação discreta, recorte interno e reciclagem de cards fora da área visível.
+
+Inclui avanço automático somente enquanto a galeria está visível, seleção por clique, setas do teclado, arraste com mouse ou toque e atendimento a `prefers-reduced-motion`. As fotografias acompanham seus respectivos cards durante a transição. Não são trocadas dentro dos cards visíveis.
+
+A verificação específica passou em 1440, 768 e 390 px: posição e expansão central, avanço automático, continuidade das imagens, teclado, clique, arraste e inércia, loop prolongado, toque no celular e interrupção do avanço automático com movimento reduzido. Não foram observados erros JavaScript ou rolagem horizontal. Resultado em `validation/gallery-results.json`. Os demais arquivos de validação registram a verificação geral anterior a esta correção.
+
 ## Diferenças e limites
 
 - Os ícones pequenos e a marca circular dos rótulos foram reconstruídos em CSS ou caracteres; não são todos os vetores exatos do original.

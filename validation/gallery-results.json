@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checks": [
+    "autoplay",
+    "continuous movement and expansion",
+    "stable photo identity during movement",
+    "keyboard",
+    "side-card click",
+    "mouse drag and momentum",
+    "infinite loop",
+    "reduced motion",
+    "mobile tap"
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "centered": true,
+      "overflow": false,
+      "active_card_width": 519.703125
+    },
+    {
+      "width": 768,
+      "centered": true,
+      "overflow": false,
+      "active_card_width": 271.390625
+    },
+    {
+      "width": 390,
+      "centered": true,
+      "overflow": false,
+      "active_card_width": 192.890625
+    }
+  ],
+  "javascript_errors": []
+}
