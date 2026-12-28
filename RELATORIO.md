@@ -45,6 +45,6 @@ As capturas finais foram renovadas após os ajustes visuais. O navegador visíve
 
 ## Entrega e publicação
 
-Projeto salvo no workspace, servidor local testado e histórico Git local criado. O servidor na porta 3000 foi configurado para reiniciar quando o ambiente acordar. A prévia privada do ambiente é https://6116d45180048191847f2a1dd5461218--3000--preview.chatgpt.site/. Não houve publicação em domínio público nem envio a repositório remoto.
+Projeto salvo no workspace, servidor local testado e histórico Git local criado. O servidor na porta 3000 foi configurado para reiniciar quando o ambiente acordar. Código enviado a https://github.com/devgustavotinti/arquiteto-archiva. Não houve publicação em domínio de produção.
 
 As instruções de execução estão em `README.md`. Antes de publicar recursos da referência, confirme as licenças e substitua os contatos pelos destinos do seu projeto. Os direitos sobre as imagens, os textos, a marca e o vídeo permanecem com seus titulares.

@@ -1,4 +1,6 @@
-# Archiva — reprodução estática
+# arquiteto-archiva
+
+Reprodução estática do site Archiva.
 
 Reprodução da página https://interior.framer.photos/ com HTML, CSS e JavaScript puro. Os arquivos usam caminhos relativos, sem dependências de instalação, Framer, analytics ou bibliotecas de interface.
 
@@ -30,4 +32,4 @@ O formulário valida os campos no navegador. Nenhuma mensagem é enviada ou arma
 
 Imagens, logotipos, textos e vídeo foram obtidos da referência pública para esta reprodução local. A propriedade e as licenças permanecem com seus respectivos titulares. O vídeo contém a identificação de copyright “2025 Rawpixel Ltd.” nos metadados. A reprodução local não concede licença de publicação desses recursos; confirme as autorizações antes de disponibilizá-los publicamente.
 
-Nenhuma publicação, envio a GitHub ou integração externa foi realizada.
+Código-fonte: https://github.com/devgustavotinti/arquiteto-archiva. O envio ao repositório não publica automaticamente um site em produção. Nenhuma integração de envio de formulários foi realizada.
