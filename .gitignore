@@ -1,0 +1,5 @@
+research/
+validation/*.png
+validation/metrics-*.json
+__pycache__/
+*.zip

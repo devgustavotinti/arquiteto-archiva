@@ -1,0 +1,33 @@
+# Archiva — reprodução estática
+
+Reprodução da página https://interior.framer.photos/ com HTML, CSS e JavaScript puro. Os arquivos usam caminhos relativos, sem dependências de instalação, Framer, analytics ou bibliotecas de interface.
+
+## Executar
+
+Na pasta do projeto:
+
+```sh
+python -m http.server 3000 --bind 0.0.0.0
+```
+
+Abra `http://localhost:3000/` no computador que está executando o servidor. Uma hospedagem estática pode servir esta pasta diretamente. As rotas são diretórios com `index.html`, incluindo contato, projetos, serviços e artigos.
+
+## Arquivos
+
+- `index.html`: página inicial.
+- `styles.css`: estilos e adaptações para desktop, tablet e celular.
+- `script.js`: navegação, rolagem, contadores, etapas, galeria, depoimentos, vídeo e validação local do formulário.
+- `assets/`: imagens, fontes e vídeo sem áudio, armazenados localmente.
+- Pastas `about-us`, `project`, `services`, `blog`, `testimonials`, `contact-us` e `404`: destinos locais dos links.
+- `RELATORIO.md`: escopo da comparação, diferenças e integrações pendentes.
+- `validation/check.py`: verificação com Playwright, quando disponível no ambiente.
+
+## Formulário
+
+O formulário valida os campos no navegador. Nenhuma mensagem é enviada ou armazenada. A interface informa isso antes e depois da validação. Para produção, conecte um serviço de envio e configure seus próprios destinos.
+
+## Recursos
+
+Imagens, logotipos, textos e vídeo foram obtidos da referência pública para esta reprodução local. A propriedade e as licenças permanecem com seus respectivos titulares. O vídeo contém a identificação de copyright “2025 Rawpixel Ltd.” nos metadados. A reprodução local não concede licença de publicação desses recursos; confirme as autorizações antes de disponibilizá-los publicamente.
+
+Nenhuma publicação, envio a GitHub ou integração externa foi realizada.

@@ -1,0 +1,50 @@
+# Relatório da reprodução
+
+Referência: https://interior.framer.photos/
+
+## Implementação
+
+Página inicial reconstruída em HTML, CSS e JavaScript puro, com as mesmas seções e os recursos visuais da referência: hero, apresentação, números, galeria de interiores, projetos, serviços, vídeo, processo, depoimentos, artigos e rodapé.
+
+As imagens, as fontes Barlow e Public Sans e o vídeo foram armazenados em `assets/`. O vídeo foi verificado por metadados: possui somente uma faixa de vídeo, sem faixa de áudio. Não há dependência do runtime Framer, pixels, analytics ou endpoints de formulário do original.
+
+Foram criados 20 destinos internos locais, além da página inicial, para manter a navegação: sobre, serviços, projetos, depoimentos, blog, contato, páginas de detalhes e 404.
+
+## Comparação realizada
+
+A página inicial original e a reprodução foram examinadas nas larguras de **1440, 768 e 390 px**, com capturas de página completa e de trechos. A referência também foi inspecionada no navegador visível em aproximadamente 1180 px.
+
+Foram preservados o recorte principal da fotografia, o título, a proporção do logotipo, a paleta, a tipografia, os cantos arredondados, a ordem das seções e os principais comportamentos responsivos. No desktop, os primeiros projetos têm composição assimétrica; no tablet, a grade passa a duas colunas; no celular, a uma coluna. O cabeçalho fica claro após rolar a página.
+
+Há boa proximidade visual na página inicial, especialmente na primeira dobra e na estrutura das seções. **Não se afirma equivalência pixel a pixel.** As animações tornam capturas de instantes diferentes parcialmente incomparáveis.
+
+## Interações e testes
+
+A validação automatizada passou em **21 rotas locais**, contando a página inicial. A execução verificou:
+
+- Ausência de rolagem horizontal em 1440, 768 e 390 px.
+- Imagens carregadas e destinos locais existentes.
+- Um título principal por página.
+- Menu, fechamento por Escape, etapas expansíveis e troca da imagem correspondente.
+- Carrossel de depoimentos, navegação manual e suporte a gesto de arrastar no celular.
+- Reprodução e pausa do vídeo local.
+- Validação do formulário de contato sem envio externo.
+- Ausência de erros JavaScript e respostas HTTP de erro na página inicial testada.
+
+As capturas finais foram renovadas após os ajustes visuais. O navegador visível também confirmou a primeira dobra local. Os resultados estão em `validation/results.json` e `validation/final-layout.json`.
+
+## Diferenças e limites
+
+- Os ícones pequenos e a marca circular dos rótulos foram reconstruídos em CSS ou caracteres; não são todos os vetores exatos do original.
+- A galeria e as animações de entrada/rolagem são implementações independentes. Ritmo, posição intermediária e alguns espaçamentos podem diferir do Framer.
+- As páginas internas usam templates estáticos com conteúdo e imagens da referência. Foram verificadas quanto a navegação e integridade, mas **não receberam a mesma comparação visual detalhada da página inicial**. Algumas composições são simplificadas, sobretudo em Sobre e nos detalhes.
+- O selo de plataforma “Made in Framer” não foi incorporado à implementação independente.
+- Os textos das duas etapas inicialmente fechadas foram resumidos; não foi verificada equivalência integral desses estados no original.
+- O mapa incorporado do contato não foi conectado. O endereço conserva o link público da referência.
+- O formulário é uma demonstração local, sem backend, armazenamento ou envio. Nenhum sucesso de envio é simulado.
+
+## Entrega e publicação
+
+Projeto salvo no workspace, servidor local testado e histórico Git local criado. O servidor na porta 3000 foi configurado para reiniciar quando o ambiente acordar. A prévia privada do ambiente é https://6116d45180048191847f2a1dd5461218--3000--preview.chatgpt.site/. Não houve publicação em domínio público nem envio a repositório remoto.
+
+As instruções de execução estão em `README.md`. Antes de publicar recursos da referência, confirme as licenças e substitua os contatos pelos destinos do seu projeto. Os direitos sobre as imagens, os textos, a marca e o vídeo permanecem com seus titulares.

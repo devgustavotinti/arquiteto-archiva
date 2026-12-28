@@ -1,0 +1,316 @@
+{
+  "viewports": [
+    {
+      "viewport": 1440,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "sections": [
+          {
+            "name": "hero",
+            "y": 0,
+            "h": 969
+          },
+          {
+            "name": "about section",
+            "y": 969,
+            "h": 1156
+          },
+          {
+            "name": "projects section",
+            "y": 2125,
+            "h": 1694
+          },
+          {
+            "name": "services section",
+            "y": 3819,
+            "h": 906
+          },
+          {
+            "name": "video-section",
+            "y": 4725,
+            "h": 900
+          },
+          {
+            "name": "process section",
+            "y": 5625,
+            "h": 999
+          },
+          {
+            "name": "testimonials section",
+            "y": 6624,
+            "h": 1106
+          },
+          {
+            "name": "blog section",
+            "y": 7730,
+            "h": 884
+          }
+        ],
+        "headings": [
+          {
+            "text": "Your dream space starts right here",
+            "w": 550,
+            "h": 259,
+            "y": 217.640625
+          },
+          {
+            "text": "Exploring spaces beyond expectations",
+            "w": 516,
+            "h": 124,
+            "y": 2278.796875
+          },
+          {
+            "text": "Thoughtful design for every space",
+            "w": 436,
+            "h": 124,
+            "y": 3972.34375
+          },
+          {
+            "text": "Every great space starts with a plan",
+            "w": 484,
+            "h": 124,
+            "y": 5850.796875
+          },
+          {
+            "text": "Real stories behind beautiful spaces",
+            "w": 516,
+            "h": 124,
+            "y": 6777.578125
+          },
+          {
+            "text": "Blog & insights",
+            "w": 516,
+            "h": 62,
+            "y": 7883.171875
+          },
+          {
+            "text": "Let's create spaces inspire living",
+            "w": 516,
+            "h": 124,
+            "y": 8766.71875
+          }
+        ],
+        "images": []
+      }
+    },
+    {
+      "viewport": 768,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 768,
+        "sections": [
+          {
+            "name": "hero",
+            "y": 0,
+            "h": 820
+          },
+          {
+            "name": "about section",
+            "y": 820,
+            "h": 743
+          },
+          {
+            "name": "projects section",
+            "y": 1563,
+            "h": 1453
+          },
+          {
+            "name": "services section",
+            "y": 3016,
+            "h": 1223
+          },
+          {
+            "name": "video-section",
+            "y": 4239,
+            "h": 591
+          },
+          {
+            "name": "process section",
+            "y": 4830,
+            "h": 982
+          },
+          {
+            "name": "testimonials section",
+            "y": 5812,
+            "h": 1094
+          },
+          {
+            "name": "blog section",
+            "y": 6906,
+            "h": 1279
+          }
+        ],
+        "headings": [
+          {
+            "text": "Your dream space starts right here",
+            "w": 550,
+            "h": 116,
+            "y": 166.1875
+          },
+          {
+            "text": "Exploring spaces beyond expectations",
+            "w": 708,
+            "h": 49,
+            "y": 1676.5625
+          },
+          {
+            "text": "Thoughtful design for every space",
+            "w": 436,
+            "h": 98,
+            "y": 3129.484375
+          },
+          {
+            "text": "Every great space starts with a plan",
+            "w": 652,
+            "h": 49,
+            "y": 4943.578125
+          },
+          {
+            "text": "Real stories behind beautiful spaces",
+            "w": 650,
+            "h": 49,
+            "y": 5925.453125
+          },
+          {
+            "text": "Blog & insights",
+            "w": 708,
+            "h": 49,
+            "y": 7019.09375
+          },
+          {
+            "text": "Let's create spaces inspire living",
+            "w": 581,
+            "h": 49,
+            "y": 8297.8125
+          }
+        ],
+        "images": []
+      }
+    },
+    {
+      "viewport": 390,
+      "errors": [],
+      "failed": [],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "sections": [
+          {
+            "name": "hero",
+            "y": 0,
+            "h": 600
+          },
+          {
+            "name": "about section",
+            "y": 600,
+            "h": 834
+          },
+          {
+            "name": "projects section",
+            "y": 1434,
+            "h": 2255
+          },
+          {
+            "name": "services section",
+            "y": 3690,
+            "h": 2058
+          },
+          {
+            "name": "video-section",
+            "y": 5748,
+            "h": 506
+          },
+          {
+            "name": "process section",
+            "y": 6254,
+            "h": 1013
+          },
+          {
+            "name": "testimonials section",
+            "y": 7267,
+            "h": 931
+          },
+          {
+            "name": "blog section",
+            "y": 8198,
+            "h": 1542
+          }
+        ],
+        "headings": [
+          {
+            "text": "Your dream space starts right here",
+            "w": 350,
+            "h": 78,
+            "y": 114.65625
+          },
+          {
+            "text": "Exploring spaces beyond expectations",
+            "w": 350,
+            "h": 68,
+            "y": 1527.859375
+          },
+          {
+            "text": "Thoughtful design for every space",
+            "w": 350,
+            "h": 68,
+            "y": 3783.234375
+          },
+          {
+            "text": "Every great space starts with a plan",
+            "w": 350,
+            "h": 68,
+            "y": 6347.109375
+          },
+          {
+            "text": "Real stories behind beautiful spaces",
+            "w": 350,
+            "h": 68,
+            "y": 7360.21875
+          },
+          {
+            "text": "Blog & insights",
+            "w": 350,
+            "h": 34,
+            "y": 8291.46875
+          },
+          {
+            "text": "Let's create spaces inspire living",
+            "w": 350,
+            "h": 68,
+            "y": 9833.546875
+          }
+        ],
+        "images": []
+      }
+    }
+  ],
+  "routes": [
+    "/.",
+    "/contact-us",
+    "/project",
+    "/about-us",
+    "/404",
+    "/services",
+    "/testimonials",
+    "/blog",
+    "/project/the-nature-pavilion",
+    "/project/urban-living-studio",
+    "/project/the-minimalist-house",
+    "/project/oakwood-retreat",
+    "/project/modern-residence",
+    "/services/architectural-design",
+    "/services/home-renovation",
+    "/services/space-planning",
+    "/services/interior-design",
+    "/services/3d-visualization",
+    "/blog/7-modern-interior-design-trends-shaping-homes",
+    "/blog/how-great-architecture-transforms-everyday",
+    "/blog/innovative-lighting-solutions-for-cozy"
+  ],
+  "passed": true
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "width": 1440,
+    "no_horizontal_overflow": true,
+    "sections": [
+      {
+        "name": "hero",
+        "height": 969
+      },
+      {
+        "name": "about section",
+        "height": 1184
+      },
+      {
+        "name": "projects section",
+        "height": 1687
+      },
+      {
+        "name": "services section",
+        "height": 879
+      },
+      {
+        "name": "video-section",
+        "height": 900
+      },
+      {
+        "name": "process section",
+        "height": 999
+      },
+      {
+        "name": "testimonials section",
+        "height": 1106
+      },
+      {
+        "name": "blog section",
+        "height": 884
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "no_horizontal_overflow": true,
+    "sections": [
+      {
+        "name": "hero",
+        "height": 820
+      },
+      {
+        "name": "about section",
+        "height": 743
+      },
+      {
+        "name": "projects section",
+        "height": 1443
+      },
+      {
+        "name": "services section",
+        "height": 1217
+      },
+      {
+        "name": "video-section",
+        "height": 591
+      },
+      {
+        "name": "process section",
+        "height": 982
+      },
+      {
+        "name": "testimonials section",
+        "height": 1094
+      },
+      {
+        "name": "blog section",
+        "height": 1279
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "no_horizontal_overflow": true,
+    "sections": [
+      {
+        "name": "hero",
+        "height": 600
+      },
+      {
+        "name": "about section",
+        "height": 834
+      },
+      {
+        "name": "projects section",
+        "height": 2239
+      },
+      {
+        "name": "services section",
+        "height": 2045
+      },
+      {
+        "name": "video-section",
+        "height": 506
+      },
+      {
+        "name": "process section",
+        "height": 1013
+      },
+      {
+        "name": "testimonials section",
+        "height": 931
+      },
+      {
+        "name": "blog section",
+        "height": 1542
+      }
+    ]
+  }
+]
