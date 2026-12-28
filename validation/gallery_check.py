@@ -102,8 +102,9 @@ with sync_playwright() as p:
         settled(page)
         check_center(page)
     still = index(page)
-    page.wait_for_timeout(3500)
-    assert index(page) == still, 'Reduced motion must disable autoplay'
+    page.wait_for_function("initial => document.querySelector('.gallery').dataset.activeIndex !== String(initial)", arg=still, timeout=5000)
+    assert index(page) == (still + 1) % 5, 'Reduced motion keeps automatic changes without interpolation'
+    settled(page)
     dimensions = []
     for width in [1440, 768, 390]:
         page.set_viewport_size({'width': width, 'height': 900 if width == 1440 else 844})

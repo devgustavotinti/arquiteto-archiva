@@ -46,7 +46,7 @@ with sync_playwright() as p:
   doc=html.fromstring(file.read_text());base=doc.xpath('//base/@href')[0]
   for href in doc.xpath('//a/@href|//img/@src|//link[@rel="stylesheet"]/@href|//script/@src'):
    if href.startswith(('http:','https:','tel:','mailto:','#')):continue
-   resolved=(file.parent/base/href).resolve()
+   resolved=(file.parent/base/unquote(urlparse(href).path)).resolve()
    assert resolved.exists(),(str(file),href,str(resolved))
   checked.append(path)
   if path=='/contact-us':

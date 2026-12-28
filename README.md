@@ -25,6 +25,11 @@ Abra `http://localhost:3000/` no computador que está executando o servidor. Uma
 - `RELATORIO.md`: escopo da comparação, diferenças e integrações pendentes.
 - `validation/check.py`: verificação geral com Playwright, quando disponível no ambiente.
 - `validation/gallery_check.py`: testes de movimento, expansão, loop, arraste, toque e movimento reduzido.
+- `validation/autoplay_check.py`: avanço automático contínuo e retomada após navegação manual.
+
+## Galeria
+
+A galeria avança automaticamente a cada 3,2 segundos enquanto está visível. Clique, arraste e setas do teclado permitem selecionar manualmente outro card; o avanço automático continua depois. Com a preferência de movimento reduzido, os cards trocam instantaneamente, sem animação de deslocamento.
 
 ## Formulário
 

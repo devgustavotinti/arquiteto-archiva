@@ -125,7 +125,7 @@
 
     function schedule() {
       stopTimer();
-      if (!inView || document.hidden || preference.matches || pointer) return;
+      if (!inView || document.hidden || pointer) return;
       timer = setTimeout(() => goTo(target + 1), 3200);
     }
 
@@ -187,6 +187,8 @@
         dragging: false,
         card: event.target.closest('.gallery-item')
       };
+      // Keep the release event even when the pointer leaves the gallery.
+      gallery.setPointerCapture(event.pointerId);
     });
 
     gallery.addEventListener('pointermove', event => {
@@ -220,7 +222,8 @@
       if (gesture.dragging) {
         const recent = performance.now() - gesture.time < 120;
         goTo(position + (recent && !cancelled ? clamp(velocity * .12, -.7, .7) : 0));
-      } else if (!cancelled && gesture.card) {
+      } else if (!cancelled && gesture.card &&
+                 document.elementFromPoint(event.clientX, event.clientY)?.closest('.gallery') === gallery) {
         goTo(Number(gesture.card.dataset.world));
       } else {
         goTo(position);
@@ -231,7 +234,20 @@
     gallery.addEventListener('pointercancel', event => release(event, true));
     gallery.addEventListener('lostpointercapture', event => release(event, true));
     gallery.addEventListener('dragstart', event => event.preventDefault());
-    document.addEventListener('visibilitychange', schedule);
+    function cancelInteraction() {
+      if (!pointer) return;
+      const id = pointer.id;
+      pointer = null;
+      gallery.classList.remove('is-dragging');
+      if (gallery.hasPointerCapture(id)) gallery.releasePointerCapture(id);
+      goTo(position);
+    }
+
+    window.addEventListener('blur', cancelInteraction);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) cancelInteraction();
+      schedule();
+    });
     preference.addEventListener('change', () => {
       if (preference.matches) goTo(target);
       schedule();

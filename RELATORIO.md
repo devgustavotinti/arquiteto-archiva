@@ -39,7 +39,15 @@ A versão inicial foi enviada primeiro à branch `main`, preservando o commit de
 
 Inclui avanço automático somente enquanto a galeria está visível, seleção por clique, setas do teclado, arraste com mouse ou toque e atendimento a `prefers-reduced-motion`. As fotografias acompanham seus respectivos cards durante a transição. Não são trocadas dentro dos cards visíveis.
 
-A verificação específica passou em 1440, 768 e 390 px: posição e expansão central, avanço automático, continuidade das imagens, teclado, clique, arraste e inércia, loop prolongado, toque no celular e interrupção do avanço automático com movimento reduzido. Não foram observados erros JavaScript ou rolagem horizontal. Resultado em `validation/gallery-results.json`. Os demais arquivos de validação registram a verificação geral anterior a esta correção.
+A verificação específica passou em 1440, 768 e 390 px: posição e expansão central, avanço automático, continuidade das imagens, teclado, clique, arraste e inércia, loop prolongado, toque no celular e trocas automáticas instantâneas com movimento reduzido. Não foram observados erros JavaScript ou rolagem horizontal. Resultado em `validation/gallery-results.json`. Os demais arquivos de validação registram a verificação geral anterior a esta correção.
+
+## Continuidade do avanço automático
+
+O temporizador avança os cards a cada 3,2 segundos enquanto a galeria está visível. A navegação manual reinicia esse prazo e o avanço automático continua em seguida. A liberação do mouse é capturada mesmo fora da galeria; uma interação interrompida por mudança de janela também é encerrada. Isso evita que o temporizador fique bloqueado por um gesto incompleto.
+
+Com `prefers-reduced-motion`, as trocas automáticas continuam, mas são instantâneas, sem deslocamento, inclinação ou interpolação. A versão do script na página foi atualizada para solicitar o arquivo novo mesmo em navegadores que guardaram a versão anterior em cache.
+
+A regressão que bloqueava o temporizador foi reproduzida antes da alteração. O teste dedicado verifica três avanços automáticos consecutivos, retomada após teclado, liberação do mouse fora da galeria, avanço automático em tablet e celular e trocas instantâneas com movimento reduzido. Resultado em `validation/autoplay-results.json`.
 
 ## Diferenças e limites
 

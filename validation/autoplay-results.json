@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "automatic_cycles": [
+    1,
+    2,
+    3
+  ],
+  "resumes_after_keyboard": true,
+  "resumes_after_outside_pointer_release": true,
+  "tablet_and_mobile_autoplay": [
+    768,
+    390
+  ],
+  "reduced_motion_uses_instant_automatic_changes": true,
+  "javascript_errors": []
+}
