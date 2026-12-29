@@ -30,7 +30,7 @@ with sync_playwright() as p:
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.goto('http://127.0.0.1:3000/', wait_until='domcontentloaded')
     gallery = page.locator('.gallery')
-    assert 'autoplay-2' in page.locator('script[src^="gallery.js"]').get_attribute('src')
+    assert 'pt-br-1' in page.locator('script[src^="gallery.js"]').get_attribute('src')
     gallery.scroll_into_view_if_needed()
     cycles = [next_automatic(page) for _ in range(3)]
     assert cycles == [1, 2, 3], cycles

@@ -7,7 +7,7 @@ function setMenu(open){
   menu.hidden=!open;
   toggles.forEach(button=>button.setAttribute('aria-expanded',String(open)));
   const toggle=document.querySelector('.menu-toggle');
-  toggle.setAttribute('aria-label',open?'Close menu':'Open menu');
+  toggle.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');
 }
 toggles.forEach(button=>button.addEventListener('click',()=>setMenu(menu.hidden)));
 document.addEventListener('keydown',event=>{if(event.key==='Escape'){setMenu(false);}});
@@ -51,7 +51,7 @@ steps.forEach((step,index)=>{
       other.querySelector('.step-answer').hidden=!active;
     });
     const photo=document.querySelector('.process-image img');
-    if(photo){photo.src=stepImages[index];photo.alt=['Choosing natural stone and materials','Developing an interior design concept','A finished contemporary interior'][index];}
+    if(photo){photo.src=stepImages[index];photo.alt=['Escolha de pedras naturais e materiais','Desenvolvimento de um conceito de interiores','Interior contemporâneo finalizado'][index];}
   });
 });
 document.querySelectorAll('.testimonial-carousel').forEach(carousel=>{
@@ -62,8 +62,8 @@ document.querySelectorAll('.testimonial-carousel').forEach(carousel=>{
   function show(next){index=(next+slides.length)%slides.length;track.style.transform=`translateX(-${index*100}%)`;slides.forEach((slide,n)=>{slide.setAttribute('aria-hidden',String(n!==index));});}
   function stop(){clearInterval(timer);}
   function start(){stop();if(!reducedMotion)timer=setInterval(()=>{if(!document.hidden)show(index+1);},7000);}
-  controls.querySelector('[aria-label="Previous testimonial"]').addEventListener('click',()=>{show(index-1);start();});
-  controls.querySelector('[aria-label="Next testimonial"]').addEventListener('click',()=>{show(index+1);start();});
+  controls.querySelector('[aria-label="Depoimento anterior"]').addEventListener('click',()=>{show(index-1);start();});
+  controls.querySelector('[aria-label="Próximo depoimento"]').addEventListener('click',()=>{show(index+1);start();});
   carousel.addEventListener('mouseenter',stop);carousel.addEventListener('mouseleave',start);
   controls.addEventListener('focusin',stop);controls.addEventListener('focusout',start);
   carousel.addEventListener('touchstart',event=>{startX=event.changedTouches[0].clientX;stop();},{passive:true});
@@ -75,16 +75,16 @@ const studioVideo=document.querySelector('.studio-video');
 if(videoButton&&studioVideo){
   videoButton.addEventListener('click',async()=>{
     if(studioVideo.paused){
-      try{await studioVideo.play();videoButton.textContent='Ⅱ';videoButton.setAttribute('aria-label','Pause video');videoButton.classList.add('playing');}
-      catch(error){videoButton.setAttribute('aria-label','Retry playing video');}
-    }else{studioVideo.pause();videoButton.textContent='▶';videoButton.setAttribute('aria-label','Play video');videoButton.classList.remove('playing');}
+      try{await studioVideo.play();videoButton.textContent='Ⅱ';videoButton.setAttribute('aria-label','Pausar vídeo');videoButton.classList.add('playing');}
+      catch(error){videoButton.setAttribute('aria-label','Tentar reproduzir o vídeo novamente');}
+    }else{studioVideo.pause();videoButton.textContent='▶';videoButton.setAttribute('aria-label','Reproduzir vídeo');videoButton.classList.remove('playing');}
   });
 }
 document.querySelectorAll('.contact-form').forEach(form=>{
   form.addEventListener('submit',event=>{
     event.preventDefault();
     if(!form.reportValidity())return;
-    form.querySelector('.form-status').textContent='Your details have been checked locally. No message was sent. Connect a form service to enable delivery.';
+    form.querySelector('.form-status').textContent='Seus dados foram validados localmente. Nenhuma mensagem foi enviada. Conecte um serviço de formulário para habilitar o envio.';
   });
 });
 if(!reducedMotion&&'IntersectionObserver' in window){

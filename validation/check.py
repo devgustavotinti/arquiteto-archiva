@@ -50,7 +50,7 @@ with sync_playwright() as p:
    assert resolved.exists(),(str(file),href,str(resolved))
   checked.append(path)
   if path=='/contact-us':
-   page.locator('[name=firstName]').fill('Local');page.locator('[name=lastName]').fill('Test');page.locator('[name=email]').fill('local@example.test');page.locator('select').select_option(label='Modern residence');page.locator('textarea').fill('Local validation only');page.locator('button[type=submit]').click();assert 'No message was sent' in page.locator('.form-status').inner_text()
+   page.locator('[name=firstName]').fill('Local');page.locator('[name=lastName]').fill('Test');page.locator('[name=email]').fill('local@example.test');page.locator('select').select_option(label='Residência contemporânea');page.locator('textarea').fill('Local validation only');page.locator('button[type=submit]').click();assert 'Nenhuma mensagem foi enviada' in page.locator('.form-status').inner_text()
   page.close()
  browser.close()
 (root/'results.json').write_text(json.dumps({'viewports':results,'routes':checked,'passed':True},indent=2))

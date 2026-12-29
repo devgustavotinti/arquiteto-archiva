@@ -29,8 +29,8 @@
     gallery.classList.add('gallery-ready');
     gallery.tabIndex = 0;
     gallery.setAttribute('role', 'region');
-    gallery.setAttribute('aria-roledescription', 'carousel');
-    gallery.setAttribute('aria-label', 'Interior design gallery. Use the arrow keys or drag to browse.');
+    gallery.setAttribute('aria-roledescription', 'carrossel');
+    gallery.setAttribute('aria-label', 'Galeria de design de interiores. Use as setas do teclado ou arraste para navegar.');
     gallery.replaceChildren();
 
     // Extra cards wrap only beyond the visible edges, keeping the loop seamless.
@@ -38,7 +38,7 @@
       const card = document.createElement('div');
       card.className = 'gallery-item';
       card.setAttribute('role', 'group');
-      card.setAttribute('aria-roledescription', 'slide');
+      card.setAttribute('aria-roledescription', 'imagem');
       const surface = document.createElement('div');
       surface.className = 'gallery-card-surface';
       const image = document.createElement('img');
@@ -96,7 +96,7 @@
         slot.card.style.pointerEvents = opacity > .2 ? 'auto' : 'none';
         slot.card.dataset.world = String(slot.world);
         slot.card.classList.toggle('featured', selected);
-        slot.card.setAttribute('aria-label', `${photo + 1} of ${photos.length}`);
+        slot.card.setAttribute('aria-label', `${photo + 1} de ${photos.length}`);
         slot.card.setAttribute('aria-hidden', String(opacity < .05));
         slot.card.setAttribute('aria-current', String(selected));
         slot.surface.style.transform = `perspective(1000px) rotateY(${tilt * .35}deg) rotateZ(${tilt}deg)`;

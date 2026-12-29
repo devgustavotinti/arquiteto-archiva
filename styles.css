@@ -2053,3 +2053,6 @@ dialog p+p {
     min-height:max(80px, calc(var(--gallery-height, 149px) - 48px));
   }
 }
+
+/* Portuguese service names may wrap without overlapping the next card. */
+html[lang="pt-BR"] .service-card h3 { white-space: normal; }

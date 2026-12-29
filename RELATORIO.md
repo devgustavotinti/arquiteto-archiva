@@ -64,3 +64,12 @@ A regressão que bloqueava o temporizador foi reproduzida antes da alteração. 
 Projeto salvo no workspace, servidor local testado e histórico Git local criado. O servidor na porta 3000 foi configurado para reiniciar quando o ambiente acordar. Código enviado a https://github.com/devgustavotinti/arquiteto-archiva. Não houve publicação em domínio de produção.
 
 As instruções de execução estão em `README.md`. Antes de publicar recursos da referência, confirme as licenças e substitua os contatos pelos destinos do seu projeto. Os direitos sobre as imagens, os textos, a marca e o vídeo permanecem com seus titulares.
+
+
+## Tradução para português brasileiro
+
+A página inicial e as 20 páginas internas foram traduzidas para português brasileiro, incluindo menus, botões, títulos, artigos, descrições de imagens, rótulos de acessibilidade, formulário, mensagens dinâmicas e metadados. O atributo de idioma passou a `pt-BR`. Nomes de pessoas, marcas e endereços próprios foram preservados; datas, notas e unidades foram localizadas sem alterar seus valores. As URLs das páginas continuam as mesmas.
+
+A versão independente e a cópia publicada em `gustavotinti.pages.dev/projetos/arquiteto-archiva/` receberam os mesmos textos e scripts. A capa do projeto no portfólio também foi traduzida. O título dos serviços pode quebrar linha para acomodar o português sem sobreposição. Os arquivos de estilo e scripts recebem uma versão de cache nova.
+
+Validação da tradução em `validation/pt-br-results.json`: 21 páginas por cópia, menus, vídeo, depoimentos, formulário e galeria automáticos verificados; layout conferido em 1440, 1200, 768 e 390 px. Sem textos conhecidos da interface original em inglês, erros JavaScript ou envio de mensagens nos testes.

@@ -1,6 +1,6 @@
 # arquiteto-archiva
 
-Reprodução estática do site Archiva.
+Reprodução estática do site Archiva em português brasileiro.
 
 Reprodução da página https://interior.framer.photos/ com HTML, CSS e JavaScript puro. Os arquivos usam caminhos relativos, sem dependências de instalação, Framer, analytics ou bibliotecas de interface.
 

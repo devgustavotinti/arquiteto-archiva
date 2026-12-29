@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "translated_pages_per_copy": 21,
+  "known_english_strings_remaining": 0,
+  "viewports": [
+    1440,
+    1200,
+    768,
+    390
+  ],
+  "menu_video_testimonials_localized": true,
+  "form_message_localized_no_submission": true,
+  "gallery_autoplay": true,
+  "javascript_errors": []
+}
